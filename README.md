@@ -26,13 +26,13 @@ IGTK-Downloader/
 ├── guardian.py             ← 守护进程
 ├── settings.py             ← 保存目录设置
 ├── vpn.conf                ← VPN 分流配置模板（可选）
-├── icon.png                ← 图标
+├── 生成图标.py             ← 首次启动自动生成统一图标（马卡龙紫）
 ├── chrome插件/             ← Chrome 扩展（加载已解压即可）
 │   ├── manifest.json
 │   ├── background.js
 │   ├── content.js
-│   ├── detect.js
-│   └── icon.png
+│   └── detect.js
+│   （icon.png 由启动脚本自动生成，无需手动处理）
 ├── 快捷指令/
 │   ├── 生成快捷指令.py     ← 生成你自己的快捷指令
 │   ├── 重新签名.py         ← 签名成 iPhone 可安装版

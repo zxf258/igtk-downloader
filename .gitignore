@@ -15,8 +15,7 @@ temp/
 *.jpg
 *.jpeg
 *.png
-!icon.png
-!chrome插件/icon.png
+# 图标由 生成图标.py 首次运行时自动生成，不入库
 
 # ===== Python 缓存 =====
 __pycache__/

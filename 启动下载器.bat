@@ -14,6 +14,9 @@ if not defined PYEXE (
   exit /b 1
 )
 
+rem 首次运行自动生成图标（已存在则跳过，不覆盖）
+%PYEXE% 生成图标.py >nul 2>&1
+
 echo 正在启动原画质下载器网页界面...
 echo 浏览器会自动打开；没弹出就手动访问 http://127.0.0.1:8765
 echo.

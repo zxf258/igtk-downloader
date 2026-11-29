@@ -1,0 +1,11 @@
+{
+  "public_host": "",
+  "tunnel_name": "igtk-downloader",
+  "tunnel_config": "",
+  "port_gui": 8765,
+  "port_phone": 8890,
+  "proxy": "",
+  "ffmpeg": "",
+  "chrome": "",
+  "python": ""
+}

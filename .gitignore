@@ -1,0 +1,33 @@
+# ===== 个人数据 / 密钥（绝不入库）=====
+key.txt                 # 访问密钥，首次运行自动生成
+config.json             # 使用者自己的配置（域名、端口等）
+guardian.lock           # 守护进程锁
+guardian.log            # 守护日志
+cf_command.txt
+cf_result.txt
+cf_shot.png
+cf_page.html
+
+# ===== 下载结果 / 缓存（用户数据，绝不入库）=====
+save/
+temp/
+*.mp4
+*.jpg
+*.jpeg
+*.png
+!icon.png
+!chrome插件/icon.png
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+
+# ===== 快捷指令：生成的临时文件（保留 .py 脚本）=====
+快捷指令/*.shortcut
+快捷指令/*.cherri
+!快捷指令/README.md
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+*.bat.bak

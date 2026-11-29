@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "原画质下载器",
+  "version": "2.0",
+  "description": "浏览 Instagram / TikTok 作品时，右下角悬浮按钮一键下载最高画质原片（无弹窗、无跳转）",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": ["activeTab", "tabs"],
+  "host_permissions": [
+    "*://www.instagram.com/*",
+    "*://www.tiktok.com/*",
+    "http://127.0.0.1:8765/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.instagram.com/*", "*://www.tiktok.com/*"],
+      "js": ["detect.js", "content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "action": {
+    "default_icon": "icon.png",
+    "default_title": "下载当前作品（也可直接点页面右下角悬浮按钮）"
+  }
+}
